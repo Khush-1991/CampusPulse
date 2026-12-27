@@ -1,0 +1,12 @@
+class: EventAttendance
+table: event_attendance
+fields:
+  eventId: int
+  userId: int
+  userName: String
+  userEmail: String
+  checkedInAt: DateTime
+indexes:
+  event_attendance_unique_idx:
+    fields: eventId, userId
+    unique: true

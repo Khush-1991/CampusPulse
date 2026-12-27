@@ -39,4 +39,14 @@ If the user asks you to test the app:
 
 The app is launched from `hello_serverpod_flutter/lib/driver.dart`, which starts the Flutter driver extension with text entry emulation turned off so the app stays usable by hand. To let the driver type, set `enableTextEntryEmulation: true` there and `hot_restart` the app.
 
-IMPORTANT: After building the first version of the app, update this AGENTS.md file with information about the app we're building. KEEP the info about the MCP server and the checklist. Remove this paragraph.
+## CampusPulse Application
+
+This app is **CampusPulse**, a lightweight Web/PWA college club and student activity hub built on Flutter Web and Serverpod 4.2.0.
+
+Key features:
+- **Events Feed** (`lib/screens/events_screen.dart`, `event_endpoint.dart`): "What's happening this week" with timeframe/category filters, 1-click RSVP, Google Calendar link builder, WhatsApp invite copy, and live RSVP metrics.
+- **Club Directory** (`lib/screens/clubs_screen.dart`, `club_endpoint.dart`): Searchable/filterable clubs with WhatsApp, Instagram, Discord links, follow/bookmark toggles, and club proposals.
+- **Recruitment Hub** (`lib/screens/recruitment_screen.dart`): Live recruitment statuses (`open`, `auditions`, `interest_form`, `closed`), deadlines, role tags, and apply links.
+- **Fast QR Check-in** (`lib/screens/checkin_screen.dart`, `lib/widgets/event_qr_dialog.dart`): 6-char check-in codes, `?checkin=CODE` deep links, scannable QR generation (`qr_flutter`), live attendee roster, and RFC-4180 CSV export.
+- **Role-Based Workspace & Handoff Vault** (`lib/screens/workspace_screen.dart`, `auth_endpoint.dart`, `handoff_endpoint.dart`): Salted SHA-256 email auth + expiring DB sessions (`UserSession`) for `student`, `club_lead`, and `admin` roles, pending club approvals, event publishing, recruitment updates, and private senior-to-junior club continuity storage (`HandoffItem`).
+- **Auto-Seeding** (`lib/src/services/seed_service.dart`): Concurrency-safe idempotent seeding of demo users (`student@campus.edu`, `lead@campus.edu`, `admin@campus.edu`), clubs, events, RSVPs, attendance, and handoff docs.

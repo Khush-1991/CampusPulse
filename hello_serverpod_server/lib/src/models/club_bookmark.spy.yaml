@@ -1,0 +1,10 @@
+class: ClubBookmark
+table: club_bookmark
+fields:
+  clubId: int
+  userId: int
+  createdAt: DateTime
+indexes:
+  club_bookmark_unique_idx:
+    fields: clubId, userId
+    unique: true

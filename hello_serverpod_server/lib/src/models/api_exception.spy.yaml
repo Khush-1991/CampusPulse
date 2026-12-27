@@ -1,0 +1,3 @@
+exception: ApiException
+fields:
+  message: String

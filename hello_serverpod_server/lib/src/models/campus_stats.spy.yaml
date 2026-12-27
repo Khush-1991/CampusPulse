@@ -1,0 +1,8 @@
+class: CampusStats
+fields:
+  totalClubs: int
+  pendingClubs: int
+  upcomingEvents: int
+  openRecruitments: int
+  totalRsvps: int
+  totalCheckIns: int

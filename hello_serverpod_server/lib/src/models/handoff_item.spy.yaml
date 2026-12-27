@@ -1,0 +1,13 @@
+class: HandoffItem
+table: handoff_item
+fields:
+  clubId: int
+  itemType: String
+  title: String
+  content: String
+  externalUrl: String?
+  authorName: String
+  isCompleted: bool
+  academicYear: String
+  updatedAt: DateTime
+  createdAt: DateTime

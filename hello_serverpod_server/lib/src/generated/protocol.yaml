@@ -1,3 +1,35 @@
+auth:
+  - register:
+  - login:
+  - demoLogin:
+  - me:
+  - logout:
+club:
+  - list:
+  - getById:
+  - create:
+  - updateRecruitment:
+  - updateSocials:
+  - setApproval:
+  - toggleBookmark:
+  - myBookmarkIds:
+  - myBookmarks:
+event:
+  - list:
+  - create:
+  - toggleRsvp:
+  - checkIn:
+  - attendees:
+  - exportAttendeesCsv:
+  - myRsvps:
+  - myAttendance:
+  - stats:
+  - delete:
+handoff:
+  - list:
+  - create:
+  - toggleComplete:
+  - delete:
 idea:
   - create:
   - list:

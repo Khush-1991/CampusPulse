@@ -1,0 +1,7 @@
+class: CheckInResult
+fields:
+  success: bool
+  alreadyCheckedIn: bool
+  message: String
+  event: CampusEvent
+  attendance: EventAttendance?

@@ -1,0 +1,5 @@
+class: EventDetail
+fields:
+  event: CampusEvent
+  hasRsvped: bool
+  hasCheckedIn: bool

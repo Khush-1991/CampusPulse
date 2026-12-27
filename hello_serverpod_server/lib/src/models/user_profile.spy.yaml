@@ -1,0 +1,10 @@
+class: UserProfile
+fields:
+  id: int
+  name: String
+  email: String
+  role: String
+  department: String
+  graduationYear: int
+  managedClubId: int?
+  createdAt: DateTime

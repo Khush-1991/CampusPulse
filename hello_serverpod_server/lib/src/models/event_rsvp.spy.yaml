@@ -1,0 +1,12 @@
+class: EventRsvp
+table: event_rsvp
+fields:
+  eventId: int
+  userId: int
+  userName: String
+  userEmail: String
+  createdAt: DateTime
+indexes:
+  event_rsvp_unique_idx:
+    fields: eventId, userId
+    unique: true

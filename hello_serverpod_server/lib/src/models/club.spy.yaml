@@ -1,0 +1,29 @@
+class: Club
+table: club
+fields:
+  name: String
+  slug: String
+  category: String
+  tagline: String
+  description: String
+  colorHex: String
+  iconName: String
+  memberCount: int
+  approvalStatus: String
+  isFeatured: bool
+  leadEmail: String
+  leadName: String
+  whatsappUrl: String?
+  instagramHandle: String?
+  discordUrl: String?
+  websiteUrl: String?
+  recruitmentStatus: String
+  recruitmentDeadline: DateTime?
+  recruitmentRoles: String?
+  recruitmentUrl: String?
+  recruitmentNotes: String?
+  createdAt: DateTime
+indexes:
+  club_slug_idx:
+    fields: slug
+    unique: true
