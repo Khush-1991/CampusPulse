@@ -2,6 +2,15 @@
 
 > **Note:** Production deployment is a **RED** action and requires explicit project owner approval before executing.
 
+## Live Production Deployment (Verified)
+
+- **Platform:** Serverpod Cloud (`starter` plan, PostgreSQL enabled)
+- **Project ID:** `campuspulse-khush` (owner: Khush vyas)
+- **Web App:** https://campuspulse-khush.serverpod.space/
+- **API:** https://campuspulse-khush.api.serverpod.space/
+- **Insights:** https://campuspulse-khush.insights.serverpod.space/
+- **Deployed Commit:** `9383077` (`Build CampusPulse college club & student activity hub`)
+
 ## Local Run Instructions (Zero Docker Required)
 
 ```bash

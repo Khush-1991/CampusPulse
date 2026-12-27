@@ -19,12 +19,16 @@
 - Updated `AGENTS.md` and tracking docs.
 
 ## Current Task
-- Final rebuild & server restart with seed race fix and mobile layout fixes applied.
+- Live production verification of https://campuspulse-khush.serverpod.space/.
+
+## Completed Tasks (Deployment)
+- Authenticated `scloud` CLI to Khush vyas's own Serverpod Cloud account.
+- Created database-enabled project **`campuspulse-khush`** (`starter` plan) and updated `hello_serverpod_server/scloud.yaml`.
+- Deployed commit `9383077` (backend + migrations + compiled Flutter Web bundle) — Upload, Cloud Build (`2m 18s`), and Rollout (`2m 11s`) **all succeeded**.
 
 ## Pending Tasks
-- Owner review of the live local app (`http://localhost:8082`).
-- Explicit approval (**RED**) before deploying to Serverpod Cloud (`harshabcd9` or a new unique project ID).
-- Optional Git commit / push after owner review.
+- Final live browser smoke test on `https://campuspulse-khush.serverpod.space/`.
+- Optional push to your own GitHub repository if desired.
 
 ## Known Bugs / Limitations
 - Running `dart test` in `hello_serverpod_server` hits an embedded-Postgres lock check inside `serverpod_test` v4.2.0 (`Another process is using the local database`) during `TestServerpod.start`, even when no Postgres process is running. All endpoints were verified live through the running Serverpod server + embedded PostgreSQL + Browser QA.
